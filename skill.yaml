@@ -1,0 +1,6 @@
+name: "fan_engagement"
+title: "Fan Engagement"
+description: "触发词「帮我做粉丝互动」。粉丝互动全流程：互动分层与画像、评论私信回复策略、互动活动设计（投票/征集/问答/直播连麦）、负面舆情应对、粉丝资产沉淀与复盘。"
+category: "Social media"
+include_in_prompt: true
+version: "0.1.0"
